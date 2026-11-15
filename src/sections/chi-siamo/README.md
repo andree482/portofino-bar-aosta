@@ -6,7 +6,7 @@ Presentazione del locale. File: `ChiSiamo.astro`. Ancora: `#chi-siamo`.
 
 ## Cosa mostra
 
-- Etichetta "IL MONDO PORTOFINO" e titolo "Un posto, tante cose da vivere."
+- Etichetta "IL MONDO PORTOFINO" e titolo "Un luogo, tante cose da vivere."
 - Foto ad arco (`src/assets/images/chi-siamo-caffe.jpg`).
 - Testo di presentazione, una linea corta e "BAR / CUCINA / ABBIGLIAMENTO".
 - Indicatore **Cosa trovi da noi ↓**, che porta alla sezione successiva. Su mobile sta allineato

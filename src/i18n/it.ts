@@ -56,9 +56,9 @@ export const it = {
 
   chiSiamo: {
     sopratitolo: "IL MONDO PORTOFINO",
-    titolo: ["Un posto,", "tante cose da vivere."],
+    titolo: ["Un luogo,", "tante cose da vivere."],
     testo:
-      "Un caffè per iniziare la giornata, una pausa pranzo, un capo che cattura lo sguardo. Portofino Boutique Café unisce bar, cucina e shopping in uno spazio dal carattere urbano, da vivere seguendo il proprio ritmo.",
+      "Un caffè per iniziare la giornata, il gusto di una pausa, il piacere di uno shopping all'insegna dello stile. Portofino Boutique Café unisce caffetteria, ristorazione e shopping in uno spazio dal carattere urbano, da vivere seguendo il proprio ritmo.",
     attivita: "BAR / CUCINA / ABBIGLIAMENTO",
     scorri: "Cosa trovi da noi",
     altFoto: "Un caffè espresso servito su un tavolo in legno del Portofino",
@@ -76,7 +76,7 @@ export const it = {
 
   menu: {
     scorri: "Scopri il menù",
-    titolo: "Il menù",
+    titolo: "Alcune delle nostre proposte",
     prenota: "Prenota un tavolo",
   },
 

@@ -39,7 +39,7 @@ export const site = {
 
   contact: {
     phone: "+39 0165 040405",
-    email: "info@portofinoboutiquecafe.it",
+    email: "contatti@portofinoboutiquecafe.it",
   },
 
   address: {

@@ -87,7 +87,7 @@ export const menu: MenuCategory[] = [
     name: { it: "Dolci", fr: "Desserts", en: "Desserts" },
     items: [
       // Nome del dolce della casa: uguale in tutte le lingue
-      { name: { it: "Portofino Noir" }, price: "6,00" },
+      { name: { it: "Portofino Noir" }, price: "8,00" },
       {
         name: {
           it: "Tiramisù della casa",

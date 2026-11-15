@@ -53,7 +53,7 @@ export const fr: Testi = {
     sopratitolo: "L'UNIVERS PORTOFINO",
     titolo: ["Un lieu,", "mille choses à vivre."],
     testo:
-      "Un café pour bien commencer la journée, une pause déjeuner, un vêtement qui attire le regard. Portofino Boutique Café réunit bar, cuisine et shopping dans un espace au caractère urbain, à vivre à votre rythme.",
+      "Un café pour bien commencer la journée, le goût d'une pause, le plaisir d'un shopping placé sous le signe du style. Portofino Boutique Café réunit café, restauration et shopping dans un espace au caractère urbain, à vivre à votre rythme.",
     attivita: "BAR / CUISINE / VÊTEMENTS",
     scorri: "Ce que nous proposons",
     altFoto: "Un espresso servi sur une table en bois du Portofino",
@@ -71,7 +71,7 @@ export const fr: Testi = {
 
   menu: {
     scorri: "Découvrir le menu",
-    titolo: "Le menu",
+    titolo: "Quelques-unes de nos propositions",
     prenota: "Réserver une table",
   },
 

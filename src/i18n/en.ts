@@ -51,7 +51,7 @@ export const en: Testi = {
     sopratitolo: "THE WORLD OF PORTOFINO",
     titolo: ["One place,", "so much to enjoy."],
     testo:
-      "A coffee to start the day, a lunch break, a piece of clothing that catches the eye. Portofino Boutique Café brings together a bar, a kitchen and a boutique in a space with an urban feel, to enjoy at your own pace.",
+      "A coffee to start the day, the pleasure of a break, a shopping trip with style. Portofino Boutique Café brings together a coffee bar, a restaurant and shopping in a space with an urban feel, to enjoy at your own pace.",
     attivita: "BAR / KITCHEN / CLOTHING",
     scorri: "What you'll find here",
     altFoto: "An espresso served on a wooden table at Portofino",
@@ -69,7 +69,7 @@ export const en: Testi = {
 
   menu: {
     scorri: "See the menu",
-    titolo: "The menu",
+    titolo: "A taste of what we offer",
     prenota: "Book a table",
   },
 
