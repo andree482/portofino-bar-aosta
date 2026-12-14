@@ -4,7 +4,8 @@ dist/
 .astro/
 
 # impostazioni locali di Claude Code (non vanno su GitHub)
-.claude/
+.claude/*
+!.claude/settings.json
 
 # foto originali dal telefono (113 MB): sul sito vanno le versioni leggere in public/foto/
 seo-images/
